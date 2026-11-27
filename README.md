@@ -1,53 +1,55 @@
-## Hi there 👋
-
 # Hey there 👋
 
-I'm **Anandhu Santhosh**, an aspiring robotics engineer based in Epsom, England.
+I'm **Anandhu Santhosh**, a final-year **Robotics Engineering & AI** student at Kingston University (2024–2027).
 
-I'm studying **Mechatronics, Robotics, and Artificial Intelligence Engineering** at Kingston University (2024-2027).
-
-I work on robotics simulation, machine learning projects, and embedded systems — building intelligent systems that bridge software and hardware.
+I build intelligent systems that bridge software and hardware — focusing on **embedded AI (TinyML)**, **robotic motion planning**, and **machine learning**.
 
 ---
 
 ## 🔧 Tools & Tech
 
-- **Python, MATLAB, C++ (Arduino)**
-- RoboDK, Google Colab, Fusion 360
-- Currently learning **Pandas** for data analysis
+- **Languages:** Python, MATLAB, C / C++
+- **AI & Data:** TensorFlow, TinyML, Pandas, Google Colab
+- **Robotics & CAD:** MATLAB Robotics System Toolbox, RoboDK, Fusion 360
+- **Embedded & Hardware:** Raspberry Pi 5, ESP32, STM32, Arduino, INA219 Power Sensors
+- **Dev Workflow:** Git, GitHub CLI, VS Code
 
 ---
 
-## 🎓 What I've Built
+## 🚀 Featured & Recent Projects
 
-- Traffic sign recognition system using MATLAB and neural networks
-- ABB IRB 1200 robot simulation of laser cutting in RoboDK 
-- Arduino-based embedded systems and sensor integration
-- Computer vision feature extraction (HOG, LBP, SURF)
+- **TinyML Energy & Latency Benchmarking (Final-Year Capstone)**  
+  Evaluating fully connected autoencoders trained on the UCI HAR dataset (TensorFlow) across low-cost embedded platforms (Raspberry Pi 5, ESP32, STM32), measuring real-world inference latency and power consumption via INA219 current sensors.
+- **UR5e 6-DOF Motion Planning & Kinematics (MATLAB)**  
+  Implemented inverse kinematics, RRT path planning, 3D orientation interpolation (Euler LERP vs. Quaternion SLERP), and circular trajectory generation for a Universal Robots UR5e manipulator.
+- **Traffic Sign Recognition System**  
+  Built a neural network-based classifier in MATLAB paired with computer vision feature extraction techniques (HOG, LBP, SURF).
+- **ABB IRB 1200 Laser Cutting Simulation**  
+  Simulated industrial robotic laser-cutting toolpaths in RoboDK.
+- **Embedded Sensor Integration**  
+  Designed Arduino-based hardware prototypes for real-time sensor acquisition and control.
 
 ---
 
 ## 🎯 Looking For
 
-Internships and placements in:
+**2027 Graduate & Entry-Level Roles** in:
 
-- Robotics & Automation
-- AI/ML Engineering  
-- Software Engineering
-- R&D
+- Robotics & Automation Engineering
+- Embedded Systems & Edge AI / TinyML
+- AI / ML Engineering
+- R&D & Software Engineering
 
 ---
 
 ## 📫 Reach Me
 
-📧 [santhoshanandhu086@gmail.com](mailto:santhoshanandhu086@gmail.com)  
+📧 [santhoshanandhu086@gmail.com](mailto:santhoshanandhu086@gmail.com)
 
 ---
 
-## 🎮 A Bit About Me
+## ⚡ A Bit About Me
 
-- 🎮 Gaming setup enthusiast
-- 🔨 I like building things from scratch
-- 🔍 Always researching new tech
-
----
+- 🔧 Hands-on DIY tinkerer (electronics, hardware, and car diagnostics)
+- 🎮 PC gaming setup enthusiast
+- 🔍 Always digging into how systems work under the hood
